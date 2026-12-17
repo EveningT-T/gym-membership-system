@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ProgressBar?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controllers.LoadingController"
+      alignment="CENTER"
+      spacing="20"
+      prefWidth="700"
+      prefHeight="400"
+      stylesheets="@../styles/style.css"
+      styleClass="loading-container">
+
+    <Label text="GYM TRACK"
+           styleClass="loading-title"/>
+
+    <Label text="Preparing your dashboard..."
+           styleClass="loading-subtitle"/>
+
+    <ProgressBar fx:id="progressBar"
+                 prefWidth="350"
+                 progress="0"
+                 styleClass="loading-progress"/>
+
+    <Label fx:id="percentageLabel"
+           text="0%"
+           styleClass="loading-percentage"/>
+
+</VBox>

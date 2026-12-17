@@ -1,0 +1,4 @@
+/data/*.accdb
+/data/*.laccdb
+/target/
+/bin/

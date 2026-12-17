@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controllers.LoginController"
+      alignment="CENTER"
+      spacing="22"
+      prefWidth="800"
+      prefHeight="600"
+      stylesheets="@../styles/style.css"
+      styleClass="login-container">
+
+    <VBox alignment="CENTER"
+          spacing="16"
+          prefWidth="430"
+          maxWidth="430"
+          styleClass="login-card">
+        <Label text="GYM TRACK"
+               styleClass="login-title"/>
+        <Label fx:id="subtitleLabel"
+               text="Sign in to continue"
+               styleClass="login-subtitle"/>
+
+        <VBox spacing="9" maxWidth="Infinity">
+            <Label text="Username" styleClass="login-field-label"/>
+            <TextField fx:id="usernameField"
+                       promptText="Enter your username"
+                       maxWidth="Infinity"
+                       styleClass="login-field"/>
+        </VBox>
+
+        <VBox spacing="9" maxWidth="Infinity">
+            <Label text="Password" styleClass="login-field-label"/>
+            <PasswordField fx:id="passwordField"
+                           promptText="Enter your password"
+                           onAction="#submit"
+                           maxWidth="Infinity"
+                           styleClass="login-field"/>
+        </VBox>
+
+        <VBox fx:id="confirmationContainer"
+              spacing="9"
+              maxWidth="Infinity"
+              visible="false"
+              managed="false">
+            <Label text="Confirm password" styleClass="login-field-label"/>
+            <PasswordField fx:id="confirmationField"
+                           promptText="Re-enter your password"
+                           onAction="#submit"
+                           maxWidth="Infinity"
+                           styleClass="login-field"/>
+        </VBox>
+
+        <Label fx:id="statusLabel"
+               wrapText="true"
+               styleClass="login-status"/>
+
+        <Button fx:id="submitButton"
+                text="Sign In"
+                onAction="#submit"
+                maxWidth="Infinity"
+                styleClass="login-button"/>
+    </VBox>
+</VBox>

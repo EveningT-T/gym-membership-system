@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.TilePane?>
+<?import javafx.scene.layout.VBox?>
+
+<ScrollPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controllers.HomeController"
+            stylesheets="@../styles/style.css"
+            fitToWidth="true"
+            hbarPolicy="NEVER"
+            styleClass="dashboard-scroll">
+    <content>
+        <VBox spacing="25" styleClass="dashboard-page">
+            <HBox alignment="CENTER_LEFT" spacing="15">
+                <VBox spacing="5">
+                    <Label text="Dashboard Overview" styleClass="page-title"/>
+                    <Label text="Welcome to your Gym Membership Tracker"
+                           styleClass="page-subtitle"/>
+                </VBox>
+            </HBox>
+
+            <Label text="Membership Overview" styleClass="section-title"/>
+            <TilePane hgap="15" vgap="15" prefColumns="4">
+                <VBox spacing="10" styleClass="dashboard-card">
+                    <Label text="Total Members" styleClass="stat-label"/>
+                    <Label fx:id="totalMembersLabel" text="0" styleClass="stat-number"/>
+                </VBox>
+                <VBox spacing="10" styleClass="dashboard-card">
+                    <Label text="Active Memberships" styleClass="stat-label"/>
+                    <Label fx:id="activeLabel" text="0" styleClass="stat-number"/>
+                </VBox>
+                <VBox spacing="10" styleClass="dashboard-card">
+                    <Label text="Pending Memberships" styleClass="stat-label"/>
+                    <Label fx:id="pendingLabel" text="0" styleClass="stat-number"/>
+                </VBox>
+                <VBox spacing="10" styleClass="dashboard-card">
+                    <Label text="Expired Memberships" styleClass="stat-label"/>
+                    <Label fx:id="expiredLabel" text="0" styleClass="stat-number"/>
+                </VBox>
+            </TilePane>
+
+            <Label text="Gym Activity" styleClass="section-title"/>
+            <TilePane hgap="15" vgap="15" prefColumns="4">
+                <VBox spacing="10" styleClass="dashboard-card">
+                    <Label text="Monthly Revenue" styleClass="stat-label"/>
+                    <Label fx:id="revenueLabel" text="PHP 0.00" styleClass="stat-number"/>
+                </VBox>
+                <VBox spacing="10" styleClass="dashboard-card">
+                    <Label text="Today's Check-ins" styleClass="stat-label"/>
+                    <Label fx:id="attendanceLabel" text="0" styleClass="stat-number"/>
+                </VBox>
+                <VBox spacing="10" styleClass="dashboard-card">
+                    <Label text="Currently Inside" styleClass="stat-label"/>
+                    <Label fx:id="insideLabel" text="0" styleClass="stat-number"/>
+                </VBox>
+                <VBox spacing="10" styleClass="dashboard-card">
+                    <Label text="Expiring Soon" styleClass="stat-label"/>
+                    <Label fx:id="expiringLabel" text="0" styleClass="stat-number"/>
+                </VBox>
+            </TilePane>
+
+            <Label text="Recent Payments" styleClass="section-title"/>
+            <TableView fx:id="recentPaymentsTable"
+                       VBox.vgrow="ALWAYS"
+                       prefHeight="300">
+                <columns>
+                    <TableColumn fx:id="transactionColumn"
+                                 text="Transaction ID"
+                                 prefWidth="130"/>
+                    <TableColumn fx:id="memberColumn"
+                                 text="Member"
+                                 prefWidth="220"/>
+                    <TableColumn fx:id="amountColumn"
+                                 text="Amount"
+                                 prefWidth="150"/>
+                    <TableColumn fx:id="methodColumn"
+                                 text="Method"
+                                 prefWidth="150"/>
+                    <TableColumn fx:id="dateColumn"
+                                 text="Date"
+                                 prefWidth="150"/>
+                </columns>
+            </TableView>
+        </VBox>
+    </content>
+</ScrollPane>
