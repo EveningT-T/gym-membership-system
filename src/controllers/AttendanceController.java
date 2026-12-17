@@ -29,7 +29,9 @@ import javafx.util.StringConverter;
 
 import models.Attendance;
 import models.Member;
+import services.AppSettings;
 import services.GymData;
+import services.ThemeManager;
 
 public class AttendanceController {
 
@@ -133,6 +135,7 @@ public class AttendanceController {
                 ButtonType.OK,
                 ButtonType.CANCEL
         );
+        ThemeManager.apply(dialog.getDialogPane(), AppSettings.getTheme());
 
         ObservableList<Member> memberChoices =
                 FXCollections.observableArrayList(GymData.members);

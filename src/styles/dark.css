@@ -74,9 +74,36 @@
     -fx-border-color: #3b82f6;
 }
 
+.dark-theme .list-view {
+    -fx-background-color: #101827;
+    -fx-control-inner-background: #101827;
+}
+
+.dark-theme .list-cell,
+.dark-theme .combo-box-popup .list-cell {
+    -fx-background-color: #1e293b;
+    -fx-text-fill: #e2e8f0;
+}
+
+.dark-theme .list-cell:filled:hover,
+.dark-theme .combo-box-popup .list-cell:filled:hover {
+    -fx-background-color: #334155;
+    -fx-text-fill: #ffffff;
+}
+
+.dark-theme .list-cell:filled:selected,
+.dark-theme .combo-box-popup .list-cell:filled:selected {
+    -fx-background-color: #1d4ed8;
+    -fx-text-fill: #ffffff;
+}
+
 .dark-theme .table-view {
     -fx-border-radius: 10;
     -fx-background-radius: 10;
+}
+
+.dark-theme .table-cell {
+    -fx-text-fill: #e2e8f0;
 }
 
 .dark-theme .table-view .column-header-background,
@@ -114,6 +141,14 @@
 
 .dark-theme .secondary-button:hover {
     -fx-background-color: #475569;
+}
+
+.dark-theme.dialog-pane {
+    -fx-background-color: #0f172a;
+}
+
+.dark-theme.dialog-pane .header-panel {
+    -fx-background-color: #182336;
 }
 
 .dark-theme .chart-plot-background,

@@ -66,8 +66,7 @@ public class LoadingController {
             stage.setScene(scene);
             stage.setTitle("GYM TRACK");
             stage.setResizable(true);
-            stage.sizeToScene();
-            stage.centerOnScreen();
+            stage.setMaximized(true);
 
         } catch (Exception e) {
             e.printStackTrace();

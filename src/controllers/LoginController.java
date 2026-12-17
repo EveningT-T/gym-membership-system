@@ -139,6 +139,7 @@ public class LoginController {
             stage.setScene(scene);
             stage.setTitle("GYM TRACK");
             stage.setResizable(false);
+            stage.setMaximized(false);
             stage.centerOnScreen();
         } catch (Exception exception) {
             throw new DatabaseException(

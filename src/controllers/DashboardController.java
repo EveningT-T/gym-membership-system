@@ -149,9 +149,12 @@ public class DashboardController {
             Stage stage = (Stage) contentArea.getScene().getWindow();
             Scene scene = new Scene(root, 800, 600);
             ThemeManager.apply(scene, AppSettings.getTheme());
+            stage.setMaximized(false);
             stage.setScene(scene);
             stage.setTitle("GYM TRACK");
             stage.setResizable(false);
+            stage.setWidth(800);
+            stage.setHeight(600);
             stage.centerOnScreen();
         } catch (IOException exception) {
             Alert alert = new Alert(Alert.AlertType.ERROR);
