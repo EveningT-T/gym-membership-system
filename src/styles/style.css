@@ -130,7 +130,7 @@
     -fx-border-color: #cbd5e1;
 }
 
-.light-theme .loading-container {
+.light-theme.loading-container {
     -fx-background-color: #f1f5f9;
 }
 

@@ -14,7 +14,7 @@ public final class AppSettings {
     private static final StringProperty contact = new SimpleStringProperty("");
     private static final StringProperty email = new SimpleStringProperty("");
     private static final IntegerProperty warningDays = new SimpleIntegerProperty(7);
-    private static final StringProperty theme = new SimpleStringProperty("Light");
+    private static final StringProperty theme = new SimpleStringProperty("Dark");
 
     private AppSettings() {
     }
@@ -74,7 +74,7 @@ public final class AppSettings {
         warningDays.set(Integer.parseInt(
                 AccessDatabase.getSetting("warningDays", "7")
         ));
-        theme.set(AccessDatabase.getSetting("theme", "Light"));
+        theme.set(AccessDatabase.getSetting("theme", "Dark"));
     }
 
     public static void save(String name, String contactNumber, String emailAddress,
@@ -103,6 +103,6 @@ public final class AppSettings {
         contact.set("");
         email.set("");
         warningDays.set(7);
-        theme.set("Light");
+        theme.set("Dark");
     }
 }
