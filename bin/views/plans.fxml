@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controllers.PlansController"
+      stylesheets="@../styles/style.css"
+      spacing="20"
+      styleClass="members-page">
+
+    <HBox alignment="CENTER_LEFT" spacing="15">
+        <VBox spacing="5">
+            <Label text="Membership Plans"
+                   styleClass="page-title"/>
+            <Label text="Manage gym membership packages and pricing"
+                   styleClass="page-subtitle"/>
+        </VBox>
+
+        <Region HBox.hgrow="ALWAYS"/>
+
+        <Button text="+ Add Plan"
+                onAction="#addPlan"
+                styleClass="primary-button"/>
+    </HBox>
+
+    <TableView fx:id="plansTable"
+               VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="idColumn"
+                         text="Plan ID"
+                         prefWidth="100"/>
+            <TableColumn fx:id="nameColumn"
+                         text="Plan Name"
+                         prefWidth="220"/>
+            <TableColumn fx:id="durationColumn"
+                         text="Duration (Months)"
+                         prefWidth="180"/>
+            <TableColumn fx:id="priceColumn"
+                         text="Price (PHP)"
+                         prefWidth="180"/>
+        </columns>
+    </TableView>
+
+    <HBox spacing="15">
+        <Button text="Edit Plan"
+                onAction="#editPlan"
+                styleClass="secondary-button"/>
+        <Button text="Delete Plan"
+                onAction="#deletePlan"
+                styleClass="danger-button"/>
+    </HBox>
+</VBox>

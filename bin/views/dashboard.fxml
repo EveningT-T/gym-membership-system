@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+ 
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+ 
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controllers.DashboardController"
+            stylesheets="@../styles/style.css"
+            prefWidth="1200"
+            prefHeight="750">
+ 
+    <!-- LEFT SIDEBAR -->
+    <left>
+        <VBox prefWidth="230"
+              spacing="12"
+              styleClass="sidebar">
+ 
+            <padding>
+                <Insets top="30"
+                        right="15"
+                        bottom="20"
+                        left="15"/>
+            </padding>
+ 
+            <!-- APPLICATION TITLE -->
+            <Label text="GYM TRACKER"
+                   styleClass="sidebar-title"/>
+ 
+            <Separator/>
+ 
+            <!-- DASHBOARD -->
+            <Button fx:id="dashboardBtn"
+                    text="Dashboard"
+                    styleClass="nav-button"
+                    onAction="#showDashboard"
+                    maxWidth="Infinity"/>
+ 
+            <!-- MEMBERS -->
+            <Button fx:id="membersBtn"
+                    text="Members"
+                    styleClass="nav-button"
+                    onAction="#showMembers"
+                    maxWidth="Infinity"/>
+ 
+            <!-- MEMBERSHIP PLANS -->
+            <Button fx:id="plansBtn"
+                    text="Membership Plans"
+                    styleClass="nav-button"
+                    onAction="#showPlans"
+                    maxWidth="Infinity"/>
+ 
+            <!-- PAYMENTS -->
+            <Button fx:id="paymentsBtn"
+                    text="Payments"
+                    styleClass="nav-button"
+                    onAction="#showPayments"
+                    maxWidth="Infinity"/>
+ 
+            <!-- ATTENDANCE -->
+            <Button fx:id="attendanceBtn"
+                    text="Attendance"
+                    styleClass="nav-button"
+                    onAction="#showAttendance"
+                    maxWidth="Infinity"/>
+ 
+            <!-- REPORTS -->
+            <Button fx:id="reportsBtn"
+                    text="Reports"
+                    styleClass="nav-button"
+                    onAction="#showReports"
+                    maxWidth="Infinity"/>
+ 
+            <!-- PUSH BOTTOM BUTTONS DOWN -->
+            <Region VBox.vgrow="ALWAYS"/>
+ 
+            <!-- SETTINGS -->
+            <Button fx:id="settingsBtn"
+                    text="Settings"
+                    styleClass="nav-button"
+                    onAction="#showSettings"
+                    maxWidth="Infinity"/>
+ 
+            <!-- LOGOUT -->
+            <Button text="Logout"
+                    styleClass="logout-button"
+                    onAction="#logout"
+                    maxWidth="Infinity"/>
+ 
+        </VBox>
+    </left>
+ 
+    <!-- MAIN CONTENT AREA -->
+    <center>
+        <StackPane fx:id="contentArea"
+                   styleClass="main-content">
+ 
+        </StackPane>
+    </center>
+ 
+</BorderPane>
