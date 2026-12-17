@@ -1,22 +1,18 @@
-## Getting Started
+# GYM TRACK
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+GYM TRACK is a JavaFX desktop app for managing gym members, membership plans, payments, and attendance. It includes an administrator sign-in, a dashboard and reports, configurable expiration warnings, and Light/Dark themes. App data is stored locally in a Microsoft Access database.
 
 ## Folder Structure
 
-The workspace contains two folders by default, where:
-
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
-
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+- `src`: Java source code, FXML views, and stylesheets
+- `lib`: JavaFX and database dependencies
+- `bin`: compiled application classes and resources
+- `data`: local Access database
 
 ## Dependency Management
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+The project uses JavaFX for its desktop interface and UCanAccess to connect to the Access database. The VS Code launch configuration is named **Launch GymTracker**.
 
 ## Application Data
 
-The application creates `data/GymMembership.accdb` on first launch. On the first run, create an administrator account at the sign-in screen; no default username or password is provided. Member, plan, payment, attendance, account, and settings data are stored in this Access database.
+The application creates `data/GymMembership.accdb` on first launch. Create the first administrator account from the sign-in screen; there are no default credentials. Members, plans, payments, attendance, accounts, and settings are stored in this database. Dark mode is the default theme.
