@@ -6,7 +6,7 @@ GYM TRACK is a JavaFX desktop app for managing gym members, membership plans, pa
 
 - `src`: Java source code, FXML views, and stylesheets
 - `lib`: JavaFX and database dependencies
-- `bin`: compiled application classes and resources
+- `target`: compiled application classes and resources
 - `data`: local Access database
 
 ## Dependency Management
