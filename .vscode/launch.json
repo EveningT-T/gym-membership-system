@@ -7,6 +7,10 @@
             "request": "launch",
             "mainClass": "App",
             "javaExec": "${env:JAVA_HOME}\\bin\\java.exe",
+            "classPaths": [
+                "${workspaceFolder}/bin",
+                "${workspaceFolder}/lib/database/ucanaccess-5.1.8-uber.jar"
+            ],
             "vmArgs": "--module-path \"${workspaceFolder}/lib/JavaFX-SDK\" --add-modules javafx.controls,javafx.fxml --enable-native-access=javafx.graphics -Djava.library.path=\"${workspaceFolder}/lib/dll\" -Dprism.verbose=true"
         }
     ]
