@@ -3,6 +3,12 @@
     -fx-background: #0f172a;
     -fx-control-inner-background: #1e293b;
     -fx-control-inner-background-alt: #182336;
+    -fx-text-inner-color: #e2e8f0;
+    -fx-text-background-color: #e2e8f0;
+    -fx-selection-bar: #1d4ed8;
+    -fx-selection-bar-text: #ffffff;
+    -fx-focus-color: #3b82f6;
+    -fx-faint-focus-color: rgba(59,130,246,0.2);
     -fx-text-fill: #e2e8f0;
 }
 
@@ -98,12 +104,23 @@
 }
 
 .dark-theme .table-view {
+    -fx-background-color: #182336;
     -fx-border-radius: 10;
     -fx-background-radius: 10;
+    -fx-control-inner-background: #182336;
+    -fx-control-inner-background-alt: #1b2940;
+    -fx-table-cell-border-color: #263449;
+    -fx-selection-bar: #1d4ed8;
+    -fx-selection-bar-text: #ffffff;
+    -fx-focus-color: #3b82f6;
 }
 
-.dark-theme .table-cell {
+.dark-theme .table-view .table-cell {
     -fx-text-fill: #e2e8f0;
+}
+
+.dark-theme .table-view .table-cell .text {
+    -fx-fill: #e2e8f0;
 }
 
 .dark-theme .table-view .column-header-background,
@@ -116,21 +133,29 @@
     -fx-text-fill: #cbd5e1;
 }
 
-.dark-theme .table-row-cell {
+.dark-theme .table-view .table-row-cell,
+.dark-theme .table-view .table-row-cell:focused {
     -fx-background-color: #182336;
     -fx-border-color: transparent transparent #263449 transparent;
     -fx-text-background-color: #e2e8f0;
 }
 
-.dark-theme .table-row-cell:odd {
+.dark-theme .table-view .table-row-cell:odd,
+.dark-theme .table-view .table-row-cell:odd:focused {
     -fx-background-color: #1b2940;
 }
 
-.dark-theme .table-row-cell:selected {
+.dark-theme .table-view .table-row-cell:selected,
+.dark-theme .table-view:focused .table-row-cell:selected,
+.dark-theme .table-view .table-row-cell:selected:focused {
     -fx-background-color: #1d4ed8;
+    -fx-text-background-color: #ffffff;
 }
 
-.dark-theme .table-row-cell:selected .text {
+.dark-theme .table-view .table-row-cell:selected .table-cell,
+.dark-theme .table-view .table-row-cell:selected .text,
+.dark-theme .table-view:focused .table-row-cell:selected .table-cell .text {
+    -fx-text-fill: #ffffff;
     -fx-fill: #ffffff;
 }
 

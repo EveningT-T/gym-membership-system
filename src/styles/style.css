@@ -511,3 +511,48 @@
     -fx-border-radius: 8;
     -fx-background-radius: 8;
 }
+
+.light-theme .table-view {
+    -fx-background-color: #ffffff;
+    -fx-control-inner-background: #ffffff;
+    -fx-control-inner-background-alt: #f8fafc;
+    -fx-text-inner-color: #0f172a;
+    -fx-text-background-color: #0f172a;
+    -fx-table-cell-border-color: #e2e8f0;
+    -fx-selection-bar: #dbeafe;
+    -fx-selection-bar-text: #1e3a8a;
+    -fx-focus-color: #2563eb;
+}
+
+.light-theme .table-view .table-row-cell,
+.light-theme .table-view .table-row-cell:focused {
+    -fx-background-color: #ffffff;
+    -fx-text-background-color: #0f172a;
+}
+
+.light-theme .table-view .table-row-cell:odd,
+.light-theme .table-view .table-row-cell:odd:focused {
+    -fx-background-color: #f8fafc;
+}
+
+.light-theme .table-view .table-cell {
+    -fx-text-fill: #0f172a;
+}
+
+.light-theme .table-view .table-cell .text {
+    -fx-fill: #0f172a;
+}
+
+.light-theme .table-view .table-row-cell:selected,
+.light-theme .table-view:focused .table-row-cell:selected,
+.light-theme .table-view .table-row-cell:selected:focused {
+    -fx-background-color: #dbeafe;
+    -fx-text-background-color: #1e3a8a;
+}
+
+.light-theme .table-view .table-row-cell:selected .table-cell,
+.light-theme .table-view .table-row-cell:selected .text,
+.light-theme .table-view:focused .table-row-cell:selected .table-cell .text {
+    -fx-text-fill: #1e3a8a;
+    -fx-fill: #1e3a8a;
+}
